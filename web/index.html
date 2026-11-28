@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>QuantumOS</title>
+  <meta name="description" content="Desktop operating environment for real IBM quantum computers.">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23070b16'/%3E%3Cg fill='none' stroke='%2322d3ee' stroke-width='4'%3E%3Ccircle cx='32' cy='32' r='13'/%3E%3Cpath d='M41 41l9 9' stroke-linecap='round'/%3E%3C/g%3E%3Ccircle cx='32' cy='32' r='4' fill='%23a78bfa'/%3E%3C/svg%3E">
+  <link rel="stylesheet" href="/css/os.css">
+  <script>window.QOS_TOKEN = "__QOS_TOKEN__";</script>
+</head>
+<body>
+  <div id="wallpaper"></div>
+  <div id="desktop">
+    <div id="desk-icons"></div>
+    <div id="desk-widget" class="hidden"></div>
+  </div>
+  <div id="windows"></div>
+  <div id="taskbar" class="hidden"></div>
+  <div id="toasts"></div>
+  <div id="lock" class="hidden"></div>
+  <div id="boot">
+    <div class="boot-inner">
+      <svg class="boot-logo" viewBox="0 0 64 64"><defs><linearGradient id="bootg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#22d3ee"/><stop offset="1" stop-color="#a78bfa"/></linearGradient></defs><g fill="none" stroke="url(#bootg)" stroke-width="3"><circle cx="32" cy="32" r="14"/><ellipse cx="32" cy="32" rx="28" ry="10" transform="rotate(-30 32 32)" stroke-opacity=".75"/><ellipse cx="32" cy="32" rx="28" ry="10" transform="rotate(30 32 32)" stroke-opacity=".45"/><path d="M40 40l10 10" stroke-width="5" stroke-linecap="round"/></g><circle cx="32" cy="32" r="4" fill="#fff"/></svg>
+      <div class="boot-title">Quantum<b>OS</b></div>
+      <div class="spinner"></div>
+      <div class="boot-log" id="boot-log"></div>
+    </div>
+  </div>
+  <noscript>QuantumOS needs JavaScript.</noscript>
+  <script type="module" src="/js/main.js"></script>
+</body>
+</html>

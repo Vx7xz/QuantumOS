@@ -1,0 +1,9 @@
+.venv/
+__pycache__/
+data/
+*.pyc
+# never commit credentials
+ibm api key.txt
+*.log
+.env
+*.key

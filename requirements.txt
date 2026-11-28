@@ -1,0 +1,6 @@
+qiskit>=2.6
+qiskit-ibm-runtime>=0.52
+qiskit-aer>=0.18
+fastapi>=0.115
+uvicorn[standard]>=0.30
+psutil>=6.0
